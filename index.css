@@ -1,0 +1,169 @@
+/* Reset dasar agar margin dan padding bawaan browser rapi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f9f5f0; /* Warna krem lembut */
+    color: #3e2723; /* Warna cokelat tua untuk teks */
+    line-height: 1.6;
+}
+
+/* Styling Header & Navigasi */
+header {
+    background-color: #4e342e; /* Cokelat kopi */
+    color: #ffffff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo h1 {
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #d7ccc8;
+}
+
+/* Styling Banner Utama (Hero) */
+.hero {
+    background-color: #6d4c41;
+    color: #ffffff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.btn-utama {
+    background-color: #d84315;
+    color: #ffffff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-utama:hover {
+    background-color: #bf360c;
+}
+
+/* Styling Bagian Produk */
+.produk-container {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.produk-container h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* Menggunakan Flexbox untuk menyejajarkan kartu produk */
+.daftar-produk {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap; /* Agar turun ke bawah jika layar kecil */
+}
+
+.kartu-produk {
+    background-color: #ffffff;
+    border: 1px solid #d7ccc8;
+    border-radius: 8px;
+    width: 280px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.kartu-produk img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.kartu-produk h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.kartu-produk p {
+    font-size: 14px;
+    color: #5d4037;
+    margin-bottom: 15px;
+}
+
+.kartu-produk .harga {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #d84315;
+    margin-bottom: 15px;
+}
+
+.btn-beli {
+    background-color: #4e342e;
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-beli:hover {
+    background-color: #3e2723;
+}
+
+/* Styling Bagian Tentang Kami */
+.tentang-kami {
+    background-color: #efebe9;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.tentang-kami h2 {
+    margin-bottom: 15px;
+}
+
+.tentang-kami p {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Styling Footer */
+footer {
+    background-color: #3e2723;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
